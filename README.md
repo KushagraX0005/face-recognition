@@ -97,4 +97,4 @@ This project is open-source and free to use for personal and educational purpose
 
 ## ✨ Author
 
-Made with ❤️ by **Parth Omar**
+Made with ❤️ by **Kushagra Nigam**
